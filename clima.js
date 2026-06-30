@@ -72,5 +72,4 @@ async function consultarClima() {
     catch (error) {
         estado.textContent = error.message;
     }
-
 }
