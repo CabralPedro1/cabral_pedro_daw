@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Consulta del Clima</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="clima.js" defer></script>
+</head>
+
+<body>
+
+    <header>
+
+        <h1>Consulta del Clima</h1>
+
+        <p>
+            Open-Meteo API
+        </p>
+
+    </header>
+
+    <main>
+        <section class="card">
+            <h2>Buscar ciudad</h2>
+            <input
+                type="text"
+                id="ciudad"
+                placeholder="Ingrese una ciudad">
+            <button id="btnClima">
+                Consultar clima
+            </button>
+            <p id="estado"></p>
+        </section>
+        <section class="card resultado">
+
+            <h2>Resultado</h2>
+            <p>
+                <strong>Ciudad:</strong>
+                <span id="nombreCiudad">-</span>
+            </p>
+            <p>
+                <strong>Temperatura:</strong>
+                <span id="temperatura">-</span> °C
+            </p>
+            <p>
+                <strong>Viento:</strong>
+                <span id="viento">-</span> km/h
+            </p>
+            <p>
+                <strong>Código del clima:</strong>
+                <span id="codigo">-</span>
+            </p>
+        </section>
+    </main>
+</body>
+</html> 
